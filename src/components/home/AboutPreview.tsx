@@ -4,7 +4,6 @@ import SectionReveal from "../SectionReveal";
 import MagneticButton from "../MagneticButton";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
 
 import Image from "next/image";
 
